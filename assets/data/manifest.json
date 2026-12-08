@@ -35,7 +35,7 @@
     },
     {
       "version": 5,
-      "type": "annual_delta",
+      "type": "initial_seed",
       "count": 262,
       "url": "assets/data/items_v5_delta_comic_1000.json.gz",
       "checksum_sha256": "ff19397f19c27455404fb442b9362117adf826937e6cf430b169bcdcd557fcc1",
@@ -46,24 +46,24 @@
       "type": "initial_seed",
       "count": 9994,
       "url": "assets/data/items_v6_delta_film_10000_p1.json.gz",
-      "checksum_sha256": "eeea5600d43c86cd6d6057e4daa1e64396c5bc801b7301d59935d59c489e79b7",
-      "size_bytes": 1201360
+      "checksum_sha256": "61b8aa75cc80652a4438fdcb446100d8ac125e9605d9aa555cc5beb90fe6f439",
+      "size_bytes": 1967617
     },
     {
       "version": 7,
       "type": "initial_seed",
       "count": 9834,
       "url": "assets/data/items_v7_delta_film_10000_p2.json.gz",
-      "checksum_sha256": "bc994ba68311700bb75a9e24acb4b5411bb8fe5c844ea0a9f2b4faae6cab8e43",
-      "size_bytes": 1387726
+      "checksum_sha256": "aa4bf30c7c92450114617b0704989334da7e0f6e889a461826bc95484b05c38f",
+      "size_bytes": 2102527
     },
     {
       "version": 8,
       "type": "initial_seed",
       "count": 4734,
       "url": "assets/data/items_v8_delta_film_5000.json.gz",
-      "checksum_sha256": "2ebae1106b1695516888acb99829b9169c38bfa2bb440646f14d9516532716c9",
-      "size_bytes": 731685
+      "checksum_sha256": "4be2911645212437363412fe25b5ac69169b67d110445b25a3796a87d42298b5",
+      "size_bytes": 1027689
     },
     {
       "version": 9,
@@ -110,24 +110,24 @@
       "type": "initial_seed",
       "count": 9979,
       "url": "assets/data/items_v14_delta_tv_10000_p1.json.gz",
-      "checksum_sha256": "255c9ec1a33e54394359007b0600b7f072ec434ca26c57ca6b78374df44c44ab",
-      "size_bytes": 1221985
+      "checksum_sha256": "4a461f750cd578d4493d10faa08f5d9de2c299f68323dfd0a3b7ea1a95c71188",
+      "size_bytes": 1458669
     },
     {
       "version": 15,
       "type": "initial_seed",
       "count": 9700,
       "url": "assets/data/items_v15_delta_tv_10000_p2.json.gz",
-      "checksum_sha256": "2b0c4d6730b1d72b9fb59416ffe0c6ea1b2b007ebf7cf9efa08b453eeec5345c",
-      "size_bytes": 1386683
+      "checksum_sha256": "a83207d10e5c38e616c1b22b425f3e7030bc0145768c08dad8fdeb398458030c",
+      "size_bytes": 1563148
     },
     {
       "version": 16,
       "type": "initial_seed",
       "count": 5485,
       "url": "assets/data/items_v16_delta_tv_6000.json.gz",
-      "checksum_sha256": "96eafd246e8f8dd597c0293ef7c8e5ccd64708af4f1546d0720f60dc8e0d0219",
-      "size_bytes": 741256
+      "checksum_sha256": "e780a90bd48ddbe388837e40e63633dbd4277cfc7087bf0a49551103caab0f64",
+      "size_bytes": 815406
     },
     {
       "version": 17,
