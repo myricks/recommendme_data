@@ -28,10 +28,10 @@
     {
       "version": 4,
       "type": "initial_seed",
-      "count": 12472,
-      "url": "assets/data/items_v4_delta_book_13000.json.gz",
-      "checksum_sha256": "9878100e4cc10f5d9d3aeccdd0e04226354ae757a5095897fd1e1bffa0afd114",
-      "size_bytes": 1934165
+      "count": 13296,
+      "url": "assets/data/items_v4_delta_book_14000.json.gz",
+      "checksum_sha256": "d0669ceb29aa5d3e0f652a0ef852401b8e14f6ded8529e84dbbdc417f141e73f",
+      "size_bytes": 2097525
     },
     {
       "version": 5,
@@ -60,34 +60,34 @@
     {
       "version": 8,
       "type": "initial_seed",
-      "count": 4734,
-      "url": "assets/data/items_v8_delta_film_5000.json.gz",
-      "checksum_sha256": "4be2911645212437363412fe25b5ac69169b67d110445b25a3796a87d42298b5",
-      "size_bytes": 1027689
+      "count": 5674,
+      "url": "assets/data/items_v8_delta_film_6000.json.gz",
+      "checksum_sha256": "5eb3da17f786d357399650d4f5bac3b9bdf73a87848627772c257b4229630483",
+      "size_bytes": 1280113
     },
     {
       "version": 9,
       "type": "initial_seed",
-      "count": 6798,
-      "url": "assets/data/items_v9_delta_game_7000.json.gz",
-      "checksum_sha256": "abae3012800cafcb71a31f4eb09c9a803c0f69e65a215c518eae16ae9f96a518",
-      "size_bytes": 987745
+      "count": 7429,
+      "url": "assets/data/items_v9_delta_game_8000.json.gz",
+      "checksum_sha256": "da80cf98dd864556d44a2c9ed6a926322e21c6407864a19bc4a88e7ea0295479",
+      "size_bytes": 1126381
     },
     {
       "version": 10,
       "type": "initial_seed",
-      "count": 4857,
-      "url": "assets/data/items_v10_delta_painting_5000.json.gz",
-      "checksum_sha256": "4fb33cb16dd0cfeceb1194fd8df95b37e779f9d2899b671ec011e3da4db7e693",
-      "size_bytes": 467004
+      "count": 5114,
+      "url": "assets/data/items_v10_delta_painting_6000.json.gz",
+      "checksum_sha256": "57a39c6962ed7557180151b0a8682b783211cf86194f3556b919222c9b6819f2",
+      "size_bytes": 511832
     },
     {
       "version": 11,
       "type": "initial_seed",
-      "count": 995,
+      "count": 907,
       "url": "assets/data/items_v11_delta_poem_1000.json.gz",
-      "checksum_sha256": "38120c0e0a2a1a2775a07953bb4d8d42b9dbfe975e7195ff1b925011a3cf4f6b",
-      "size_bytes": 136805
+      "checksum_sha256": "ac86bdec56e3ce0efae1741f4b09616b3cdb35d40f344c1e74f541a3892ea3cf",
+      "size_bytes": 117202
     },
     {
       "version": 12,
@@ -100,10 +100,10 @@
     {
       "version": 13,
       "type": "initial_seed",
-      "count": 4043,
-      "url": "assets/data/items_v13_delta_theatre_4000.json.gz",
-      "checksum_sha256": "ee7c567d78969f3e303079c351059d06e73710f0d883684497b77b764223defc",
-      "size_bytes": 459618
+      "count": 389,
+      "url": "assets/data/items_v13_delta_theatre_1000.json.gz",
+      "checksum_sha256": "c4afb37e6270167aca01abb8424454ec98f7bee2aad1091678db1550ba12c1d0",
+      "size_bytes": 84888
     },
     {
       "version": 14,
