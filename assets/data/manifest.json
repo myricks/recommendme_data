@@ -6,136 +6,136 @@
       "type": "initial_seed",
       "count": 8368,
       "url": "assets/data/items_v1_delta_album_10000_p1.json.gz",
-      "checksum_sha256": "678968d3879099227aaec19e53197299f6d7fb28f82b4545ea56501abfb2ec1b",
-      "size_bytes": 911394
+      "checksum_sha256": "873baacf7df9030822e51b5833e698e3fdb05ef90a038055a014aeaf059cd39f",
+      "size_bytes": 916346
     },
     {
       "version": 2,
       "type": "initial_seed",
       "count": 9993,
       "url": "assets/data/items_v2_delta_album_10000_p2.json.gz",
-      "checksum_sha256": "3e061fe77f284f955a98ba9d96031c28338c7d57d0309a41c0666f71e73da32e",
-      "size_bytes": 1309499
+      "checksum_sha256": "709dcdf1af07ed7327d11ae7487a4466148e84b0df120694be44e9ffcc80cb2a",
+      "size_bytes": 1312014
     },
     {
       "version": 3,
       "type": "initial_seed",
       "count": 9983,
       "url": "assets/data/items_v3_delta_album_10000_p3.json.gz",
-      "checksum_sha256": "b0f092ff92529b208b1e3aa3701cef32fab427063f0f66b1df62b888bb386b4f",
-      "size_bytes": 1313994
+      "checksum_sha256": "ce2c9d1c4491369af45739d9d88ce9fb97f51e5372c1f4a0f3cdada0f3cc73e7",
+      "size_bytes": 1316514
     },
     {
       "version": 4,
       "type": "initial_seed",
-      "count": 11911,
+      "count": 11899,
       "url": "assets/data/items_v4_delta_book_12000.json.gz",
-      "checksum_sha256": "6ae1d120c4c9cec119bf54c16bfce7c90d3e068244bdcd3919711b1970b19e3e",
-      "size_bytes": 1883188
+      "checksum_sha256": "953b2fdf0df32eba3b08d85bd0542b6506056a43a5d002dd4f5b1c042450c761",
+      "size_bytes": 1880740
     },
     {
       "version": 5,
       "type": "initial_seed",
       "count": 262,
       "url": "assets/data/items_v5_delta_comic_1000.json.gz",
-      "checksum_sha256": "e342965682646353e5567c81bd44ac5f75fb49c944096ba035a3e0dbe27b8ad4",
-      "size_bytes": 27171
+      "checksum_sha256": "786c1f2cb19f4bc3f2b9a0b3e532281c30f0deabd5e31960dca057468ba6c166",
+      "size_bytes": 27318
     },
     {
       "version": 6,
       "type": "initial_seed",
       "count": 9993,
       "url": "assets/data/items_v6_delta_film_10000_p1.json.gz",
-      "checksum_sha256": "9437133344a55d58e8f77327d013cf2ab228a59c4d96b3d2861014b678188607",
-      "size_bytes": 1953617
+      "checksum_sha256": "6396f19e717abc9cf6be081e5933fb9a0132b665b34b5e3b384356d608975ff3",
+      "size_bytes": 1967308
     },
     {
       "version": 7,
       "type": "initial_seed",
       "count": 9833,
       "url": "assets/data/items_v7_delta_film_10000_p2.json.gz",
-      "checksum_sha256": "fe1734a22eb340c8d2f2c9bf8795463a63e8e203fec4f285d046b47292b98a7e",
-      "size_bytes": 2091681
+      "checksum_sha256": "42458f3401ff5e0fca1e891a77a3c4dea10f0c604b178d4b1169ab7df363b086",
+      "size_bytes": 2102435
     },
     {
       "version": 8,
       "type": "initial_seed",
       "count": 5674,
       "url": "assets/data/items_v8_delta_film_6000.json.gz",
-      "checksum_sha256": "5f5ed38657abec3d2d5ad90e2a4688ba74e4f8202eac0fb2b0053928d8892819",
-      "size_bytes": 1280133
+      "checksum_sha256": "5422f5cf13a4e7ff3ea8c286d3ec6ffbf44e4724f6b56d0a5cf30f60d1438bd7",
+      "size_bytes": 1284754
     },
     {
       "version": 9,
       "type": "initial_seed",
       "count": 7427,
       "url": "assets/data/items_v9_delta_game_8000.json.gz",
-      "checksum_sha256": "d70ba6fe58dde7fa03e37de853c82e0d3db5e85d848ecc8c7ecc09e1ea9d9a5d",
-      "size_bytes": 1126226
+      "checksum_sha256": "ae21e7a165989a156a6fb26b922f9eaf7f8b99e0013ac8510a3fb606af6ab57e",
+      "size_bytes": 1125543
     },
     {
       "version": 10,
       "type": "initial_seed",
       "count": 5112,
       "url": "assets/data/items_v10_delta_painting_6000.json.gz",
-      "checksum_sha256": "17260915e7cdb1f1f5bf327dd6bf890b656b54d44e8490bd9e8578ab2036c74c",
-      "size_bytes": 511534
+      "checksum_sha256": "b47c1bb06ba5e96f8d6bc5736d98edb2a2ede5bd37b232ddd0c5d093e2f802ba",
+      "size_bytes": 514282
     },
     {
       "version": 11,
       "type": "initial_seed",
-      "count": 1303,
+      "count": 1302,
       "url": "assets/data/items_v11_delta_poem_2000.json.gz",
-      "checksum_sha256": "70acf90f1e8806a2220b1c72971780d270186b2aa1dd3d7523cfdf14a8c20a4d",
-      "size_bytes": 197375
+      "checksum_sha256": "ca7833bd646076542ee97e7c05d655c90a9af5948b31fb3c01a4c6d2f185fb3e",
+      "size_bytes": 197602
     },
     {
       "version": 12,
       "type": "initial_seed",
-      "count": 1849,
+      "count": 1847,
       "url": "assets/data/items_v12_delta_sculpture_2000.json.gz",
-      "checksum_sha256": "48fa9f2f9551a80af73c21a31c847d339093424ffa19560f71131858daa343a2",
-      "size_bytes": 166554
+      "checksum_sha256": "1fd73349318fcd571deca2a5e9d64e44c0bd394e999e0c0ca07117a512631c8e",
+      "size_bytes": 166819
     },
     {
       "version": 13,
       "type": "initial_seed",
-      "count": 1238,
+      "count": 1236,
       "url": "assets/data/items_v13_delta_theatre_2000.json.gz",
-      "checksum_sha256": "f24cca7758217b42e5e4e30818a6af09c633f7c6690f08d796e7b275a82c9248",
-      "size_bytes": 181138
+      "checksum_sha256": "ff46cf1ebf32ce971de561ab702a6fb26fbd04c0b8be6ad30e524a6b124b3759",
+      "size_bytes": 180899
     },
     {
       "version": 14,
       "type": "initial_seed",
-      "count": 9348,
+      "count": 9340,
       "url": "assets/data/items_v14_delta_tv_10000_p1.json.gz",
-      "checksum_sha256": "fd438c985348d2d4a26762df03a3cf3e499b83dd6ad07489b91dfc2a7bd1ca5a",
-      "size_bytes": 1408604
+      "checksum_sha256": "0755caacac5bd9dd1ea889c6bb4e5c4dbf7ef78a78c76219126728567d9ab433",
+      "size_bytes": 1414526
     },
     {
       "version": 15,
       "type": "initial_seed",
-      "count": 8989,
+      "count": 8986,
       "url": "assets/data/items_v15_delta_tv_9000_p2.json.gz",
-      "checksum_sha256": "982cee4f762c3f7500b97cafb182691bd76e7ee1155670bca7594919129f7234",
-      "size_bytes": 1497136
+      "checksum_sha256": "b1e26704bd84eca63ff33c8391f570e4b950c9986548d7a8860a0ee6db6d5a7e",
+      "size_bytes": 1500873
     },
     {
       "version": 16,
       "type": "initial_seed",
-      "count": 4778,
+      "count": 4774,
       "url": "assets/data/items_v16_delta_tv_5000.json.gz",
-      "checksum_sha256": "b3173a89d69fecc19c6cec1cbec7eac299b9df02e4795b3e781db67ea03898e9",
-      "size_bytes": 754676
+      "checksum_sha256": "ee6cf9960dbefd8526ac964a6b64b03cfe32556aa0c6ac6a5c330c18a61882d9",
+      "size_bytes": 756777
     },
     {
       "version": 17,
       "type": "initial_seed",
       "count": 2075,
       "url": "assets/data/items_v17_delta_song_2000.json.gz",
-      "checksum_sha256": "6721255165c75a4be679735adbb2e1b9ffd1794a097a3491a6cfebfc8eea35b9",
-      "size_bytes": 273575
+      "checksum_sha256": "ccbfc75a999b5fa2f7e760fa9c6e535bd4f4822a3ed76f46388e644851dfc2d4",
+      "size_bytes": 274593
     }
   ]
 }
